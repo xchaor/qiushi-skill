@@ -1,6 +1,6 @@
 # nanobot 使用说明
 
-`qiushi-skill` 在 nanobot 中以 skill 方式集成。核心做法是：将 `skills/` 目录复制到 nanobot 的工作区 skills 目录，nanobot 会自动发现并加载。
+`jiaoyuan-skill` 在 nanobot 中以 skill 方式集成。核心做法是：将 `skills/` 目录复制到 nanobot 的工作区 skills 目录，nanobot 会自动发现并加载。
 
 ## 快速开始
 

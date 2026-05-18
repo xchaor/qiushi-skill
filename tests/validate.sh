@@ -91,7 +91,7 @@ done
 # --- 必要文件校验 ---
 echo "Validating required files..."
 for f in \
-  bin/qiushi-skill.mjs \
+  bin/jiaoyuan-skill.mjs \
   bin/lib/detect-platform.mjs \
   bin/lib/install.mjs \
   bin/lib/validate.mjs \
@@ -199,7 +199,7 @@ if [ -x "$HOOK" ] || chmod +x "$HOOK"; then
   if [ -n "$hook_output" ]; then
     if ! printf '%s' "$hook_output" | json_validate_stdin; then
       fail "Bash hook output is not valid JSON"
-    elif ! printf '%s' "$hook_output" | grep -q "qiushi:arming-thought"; then
+    elif ! printf '%s' "$hook_output" | grep -q "jiaoyuan:arming-thought"; then
       fail "Bash hook payload missing skill context"
     fi
   else

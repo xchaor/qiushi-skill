@@ -1,13 +1,13 @@
-# qiushi-skill for OpenClaw
+# jiaoyuan-skill for OpenClaw
 
 按 **2026-04-14** 查阅到的 OpenClaw 官方文档，OpenClaw 可以把 Claude / Cursor / Codex bundles 映射成原生 OpenClaw 插件，并支持直接从 GitHub 仓库读取 marketplace。
 
 ## 推荐路径：直接走 GitHub marketplace
 
 ```bash
-openclaw plugins marketplace list HughYau/qiushi-skill
-openclaw plugins install qiushi-skill --marketplace HughYau/qiushi-skill
-openclaw plugins enable qiushi-skill
+openclaw plugins marketplace list HughYau/jiaoyuan-skill
+openclaw plugins install jiaoyuan-skill --marketplace HughYau/jiaoyuan-skill
+openclaw plugins enable jiaoyuan-skill
 openclaw gateway restart
 ```
 
@@ -21,7 +21,7 @@ openclaw gateway restart
 
 ## 验证
 
-1. 运行 `openclaw plugins list`，确认 `qiushi-skill` 已安装并启用。
+1. 运行 `openclaw plugins list`，确认 `jiaoyuan-skill` 已安装并启用。
 2. 新开一个会话，检查入口 skill 是否把 `arming-thought` 注入到方法论路由中。
 3. 用一个简单 case 验证方法论触发，例如：
 
@@ -32,5 +32,5 @@ openclaw gateway restart
 4. 如需验证仓库本身是否完整，运行：
 
 ```bash
-npx qiushi-skill validate
+npx jiaoyuan-skill validate
 ```

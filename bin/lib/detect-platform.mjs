@@ -2,9 +2,9 @@ import os from "node:os";
 import path from "node:path";
 import { access } from "node:fs/promises";
 
-export const PACKAGE_NAME = "qiushi-skill";
-export const REPOSITORY = "HughYau/qiushi-skill";
-export const GITHUB_BLOB_BASE = "https://github.com/HughYau/qiushi-skill/blob/main";
+export const PACKAGE_NAME = "jiaoyuan-skill";
+export const REPOSITORY = "HughYau/jiaoyuan-skill";
+export const GITHUB_BLOB_BASE = "https://github.com/HughYau/jiaoyuan-skill/blob/main";
 
 async function exists(targetPath) {
   try {
@@ -61,7 +61,7 @@ export function getPlatformCatalog({ cwd = process.cwd(), homeDir = os.homedir()
       [
         `openclaw plugins marketplace list ${REPOSITORY}`,
         `openclaw plugins install ${PACKAGE_NAME} --marketplace ${REPOSITORY}`,
-        "openclaw plugins enable qiushi-skill",
+        "openclaw plugins enable jiaoyuan-skill",
         "openclaw gateway restart",
       ]
     ),

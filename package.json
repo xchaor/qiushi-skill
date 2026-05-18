@@ -1,12 +1,12 @@
 {
-  "name": "qiushi-skill",
+  "name": "jiaoyuan-skill",
   "version": "1.3.1",
   "description": "以经典唯物辩证法与实践哲学武装 AI Agent 大脑的方法论 Skills 合集",
   "author": "HughYau",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "qiushi-skill": "./bin/qiushi-skill.mjs"
+    "jiaoyuan-skill": "./bin/jiaoyuan-skill.mjs"
   },
   "files": [
     "skills",
@@ -29,21 +29,21 @@
     "node": ">=18.17"
   },
   "scripts": {
-    "validate": "node ./bin/qiushi-skill.mjs validate",
+    "validate": "node ./bin/jiaoyuan-skill.mjs validate",
     "validate:sh": "bash tests/validate.sh",
     "validate:win": "powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File tests/validate.ps1",
-    "test": "node ./bin/qiushi-skill.mjs validate",
+    "test": "node ./bin/jiaoyuan-skill.mjs validate",
     "test:sh": "bash tests/validate.sh",
     "test:win": "powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File tests/validate.ps1",
-    "verify:install": "node ./bin/qiushi-skill.mjs validate"
+    "verify:install": "node ./bin/jiaoyuan-skill.mjs validate"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/HughYau/qiushi-skill.git"
+    "url": "git+https://github.com/HughYau/jiaoyuan-skill.git"
   },
-  "homepage": "https://github.com/HughYau/qiushi-skill#readme",
+  "homepage": "https://github.com/HughYau/jiaoyuan-skill#readme",
   "bugs": {
-    "url": "https://github.com/HughYau/qiushi-skill/issues"
+    "url": "https://github.com/HughYau/jiaoyuan-skill/issues"
   },
   "keywords": [
     "agent",

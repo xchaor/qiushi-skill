@@ -11,7 +11,7 @@ const REQUIRED_JSON_FILES = [
 ];
 
 const REQUIRED_FILES = [
-  "bin/qiushi-skill.mjs",
+  "bin/jiaoyuan-skill.mjs",
   "bin/lib/detect-platform.mjs",
   "bin/lib/install.mjs",
   "bin/lib/validate.mjs",
@@ -162,7 +162,7 @@ async function validateHookStructure(repoRoot, hooksJson, errors) {
   await chmod(shellHookPath, 0o755).catch(() => {});
 
   const shellHook = await readFile(shellHookPath, "utf8");
-  validateTextIncludes(shellHook, "qiushi:arming-thought", "hooks/session-start", errors);
+  validateTextIncludes(shellHook, "jiaoyuan:arming-thought", "hooks/session-start", errors);
   validateTextIncludes(shellHook, "hookSpecificOutput", "hooks/session-start", errors);
   validateTextIncludes(shellHook, "additionalContext", "hooks/session-start", errors);
   validateTextIncludes(shellHook, "\"additional_context\"", "hooks/session-start", errors);
@@ -171,7 +171,7 @@ async function validateHookStructure(repoRoot, hooksJson, errors) {
 
   const psHook = await readFile(path.join(repoRoot, "hooks", "session-start.ps1"), "utf8");
   validateTextIncludes(psHook, "ConvertTo-AsciiJsonString", "hooks/session-start.ps1", errors);
-  validateTextIncludes(psHook, "qiushi:arming-thought", "hooks/session-start.ps1", errors);
+  validateTextIncludes(psHook, "jiaoyuan:arming-thought", "hooks/session-start.ps1", errors);
   validateTextIncludes(psHook, "hookSpecificOutput", "hooks/session-start.ps1", errors);
   validateTextIncludes(psHook, "additionalContext", "hooks/session-start.ps1", errors);
   validateTextIncludes(psHook, "\"additional_context\"", "hooks/session-start.ps1", errors);
@@ -213,8 +213,8 @@ export async function runValidation({ repoRoot, stdout = process.stdout, stderr 
     const marketplaceVersion = marketplaceJson.metadata?.version;
     const pluginVersion = marketplaceJson.plugins?.[0]?.version;
 
-    if (!packageJson.bin?.["qiushi-skill"]) {
-      errors.push("package.json is missing bin.qiushi-skill");
+    if (!packageJson.bin?.["jiaoyuan-skill"]) {
+      errors.push("package.json is missing bin.jiaoyuan-skill");
     }
     if (marketplaceVersion !== packageVersion) {
       errors.push(`Version mismatch: package.json=${packageVersion}, marketplace metadata=${marketplaceVersion}`);

@@ -20,19 +20,19 @@ const packageRoot = path.resolve(binDir, "..");
 const packageJson = JSON.parse(await readFile(path.join(packageRoot, "package.json"), "utf8"));
 
 function printHelp() {
-  console.log(`qiushi-skill v${packageJson.version}
+  console.log(`jiaoyuan-skill v${packageJson.version}
 
 Usage:
-  npx qiushi-skill
-  npx qiushi-skill install [--target <platform>] [--scope user|project] [--no-hooks]
-  npx qiushi-skill validate
-  npx qiushi-skill uninstall --target <platform> [--scope user|project]
-  npx qiushi-skill --help
-  npx qiushi-skill --version
+  npx jiaoyuan-skill
+  npx jiaoyuan-skill install [--target <platform>] [--scope user|project] [--no-hooks]
+  npx jiaoyuan-skill validate
+  npx jiaoyuan-skill uninstall --target <platform> [--scope user|project]
+  npx jiaoyuan-skill --help
+  npx jiaoyuan-skill --version
 
 Platforms:
-  claude-code   Copy plugin bundle into ~/.claude/plugins/qiushi-skill
-  cursor        Copy plugin bundle into ~/.cursor/plugins/qiushi-skill
+  claude-code   Copy plugin bundle into ~/.claude/plugins/jiaoyuan-skill
+  cursor        Copy plugin bundle into ~/.cursor/plugins/jiaoyuan-skill
   openclaw      Print official GitHub marketplace setup guidance
   hermes        Print native Hermes skills setup guidance
   codex         Print manual setup guidance
@@ -40,11 +40,11 @@ Platforms:
   all           Copy managed bundles and print setup guidance for the rest
 
 Examples:
-  npx qiushi-skill
-  npx qiushi-skill install --target claude-code --scope user
-  npx qiushi-skill install --target claude-code,cursor --scope project --no-hooks
-  npx qiushi-skill validate
-  npx qiushi-skill uninstall --target claude-code --scope user
+  npx jiaoyuan-skill
+  npx jiaoyuan-skill install --target claude-code --scope user
+  npx jiaoyuan-skill install --target claude-code,cursor --scope project --no-hooks
+  npx jiaoyuan-skill validate
+  npx jiaoyuan-skill uninstall --target claude-code --scope user
 `);
 }
 
@@ -188,7 +188,7 @@ function printInstallResults(results) {
     }
   }
 
-  console.log("✓ 运行 `npx qiushi-skill validate` 自检当前 checkout 或已发布 bundle。");
+  console.log("✓ 运行 `npx jiaoyuan-skill validate` 自检当前 checkout 或已发布 bundle。");
 }
 
 async function runInstall(parsed) {

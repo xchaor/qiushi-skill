@@ -1,4 +1,4 @@
-# qiushi-skill for nanobot
+# jiaoyuan-skill for nanobot
 
 按下面步骤接入：
 
