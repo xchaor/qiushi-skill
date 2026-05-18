@@ -1,4 +1,4 @@
-# qiushi-skill for Codex
+# ystz-skill for Codex
 
 按下面步骤接入：
 
@@ -19,7 +19,7 @@
 5. 优先运行：
 
 ```bash
-npx qiushi-skill validate
+npx ystz-skill validate
 ```
 
 6. 如果当前环境没有 Node.js，再在 Windows 上运行：

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HughYau/qiushi-skill/main/assets/logo_main.png" width="400"/>
+  <img src="https://raw.githubusercontent.com/HughYau/ystz-skill/main/assets/logo_main.png" width="400"/>
 </p>
 
-# 🔴 求是 Skill —— 武装 AI 的大脑
+# 🔴 元始天尊 Skill —— 武装 AI 的大脑
 
 <p align="center">
   <strong>语言</strong>：
@@ -16,7 +16,7 @@
 
 
 <p align="center">
-  <a href="https://hughyau.com/qiushi-skill/">
+  <a href="https://hughyau.com/ystz-skill/">
     <img src="https://img.shields.io/badge/%E5%85%88%E7%9C%8B%E4%BB%8B%E7%BB%8D%E9%A1%B5-%E6%9B%B4%E7%9B%B4%E8%A7%82%E5%9C%B0%E7%90%86%E8%A7%A3%E6%B1%82%E6%98%AF%20-8b1a1a?style=for-the-badge&labelColor=f5efe6&color=8b1a1a" alt="先看介绍页">
   </a>
 </p>
@@ -25,7 +25,7 @@
 
 **你的 AI 不应该是一个唯唯诺诺的工具。它应该是一个先看事实、再下判断的行动者。**
 
-「求是 Skill」是一个 AI Agent Skills 合集，从经典唯物辩证法与实践哲学中提炼出一条总原则和九大方法论工具，系统性地武装 AI 的大脑。不是口号，不是鸡汤，而是可操作的方法论集合。
+「元始天尊 Skill」是一个 AI Agent Skills 合集，从经典唯物辩证法与实践哲学中提炼出一条总原则和九大方法论工具，系统性地武装 AI 的大脑。不是口号，不是鸡汤，而是可操作的方法论集合。
 
 每一条方法都有据可依、有迹可循，直接引用经典著作原文（详见各 skill 目录下的 `original-texts.md`）。
 
@@ -34,7 +34,7 @@
 感谢大家的支持，项目冲上了 **Github 4 月 9 日日榜第七**！
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/HughYau/qiushi-skill/main/assets/github0409trend.png" alt="4月9日日榜第七" width="760"/>
+   <img src="https://raw.githubusercontent.com/HughYau/ystz-skill/main/assets/github0409trend.png" alt="4月9日日榜第七" width="760"/>
 </p>
 
 >  "让人讲话，天不会塌下来。"
@@ -111,30 +111,30 @@ graph TD
 
 ## 📋 展示示例
 
-这里收集了大家在使用求是 Skill 过程中的真实案例。欢迎在 [Discussions](https://github.com/HughYau/qiushi-skill/discussions) 中分享你使用经验帮助项目改进！
+这里收集了大家在使用元始天尊 Skill 过程中的真实案例。欢迎在 [Discussions](https://github.com/HughYau/ystz-skill/discussions) 中分享你使用经验帮助项目改进！
 
-- 📖 **[分析外行指导内行问题](https://mp.weixin.qq.com/s/bg5cgSAscy37T4gv9YJG0A)**：展示了如何用求是 Skill 拆解复杂的职场现象。
-- 🤖 **[ZZZ 白话讲 AI —— 用“求是方法论”写一本零基础 AI 认知书](https://github.com/mfkyddh/ZZZ-Simple-AI)**：以“求是”方法论组织 AI 入门知识。
-- 🛠️ **[Harness Ralph Qiushi](https://github.com/Tiyou-zm/harness-ralph-qiushi)**：结合求是调查研究与矛盾分析法，构建可靠的长线 Agent 交付循环工作流。
+- 📖 **[分析外行指导内行问题](https://mp.weixin.qq.com/s/bg5cgSAscy37T4gv9YJG0A)**：展示了如何用元始天尊 Skill 拆解复杂的职场现象。
+- 🤖 **[ZZZ 白话讲 AI —— 用“元始天尊方法论”写一本零基础 AI 认知书](https://github.com/mfkyddh/ZZZ-Simple-AI)**：以“元始天尊”方法论组织 AI 入门知识。
+- 🛠️ **[Harness Ralph Qiushi](https://github.com/Tiyou-zm/harness-ralph-qiushi)**：结合元始天尊调查研究与矛盾分析法，构建可靠的长线 Agent 交付循环工作流。
 ## 📦 安装
 
 
-### 方式一：`npx qiushi-skill` 一键安装（首推）
+### 方式一：`npx ystz-skill` 一键安装（首推）
 
 默认进入交互式安装：
 
 ```bash
-npx qiushi-skill
+npx ystz-skill
 ```
 
 也支持非交互式：
 
 ```bash
-npx qiushi-skill install --target claude-code --scope user
-npx qiushi-skill install --target claude-code,cursor --scope project
-npx qiushi-skill install --target openclaw
-npx qiushi-skill uninstall --target claude-code --scope user
-npx qiushi-skill validate
+npx ystz-skill install --target claude-code --scope user
+npx ystz-skill install --target claude-code,cursor --scope project
+npx ystz-skill install --target openclaw
+npx ystz-skill uninstall --target claude-code --scope user
+npx ystz-skill validate
 ```
 
 CLI 会：
@@ -148,14 +148,14 @@ CLI 会：
 仓库根现已提供 `.claude-plugin/marketplace.json`，可以直接从 GitHub 仓库发现：
 
 ```text
-/plugin marketplace add HughYau/qiushi-skill
-/plugin install qiushi-skill@qiushi-skill
+/plugin marketplace add HughYau/ystz-skill
+/plugin install ystz-skill@ystz-skill
 ```
 
 ### 方式三：Claude Plugin Hub（备选）
 
 ```bash
-npx claudepluginhub hughyau/qiushi-skill
+npx claudepluginhub hughyau/ystz-skill
 ```
 
 
@@ -165,20 +165,20 @@ npx claudepluginhub hughyau/qiushi-skill
 如果你在让 Claude Code、Cursor Agent 或其他终端型 AI 助手代你安装，可以直接粘贴下面这段：
 
 ```text
-请帮我安装 qiushi-skill：
+请帮我安装 ystz-skill：
 
 1. 如果当前目录还没有这个仓库，执行：
-   git clone https://github.com/HughYau/qiushi-skill
+   git clone https://github.com/HughYau/ystz-skill
 
 2. 进入仓库目录：
-   cd qiushi-skill
+   cd ystz-skill
 
 3. 如果当前环境有 Node.js 18.17+，优先执行：
-   npx qiushi-skill install --target claude-code --scope user
+   npx ystz-skill install --target claude-code --scope user
 
 4. 如果当前环境是 Claude Code，也可以走官方链路：
-   /plugin marketplace add HughYau/qiushi-skill
-   /plugin install qiushi-skill@qiushi-skill
+   /plugin marketplace add HughYau/ystz-skill
+   /plugin install ystz-skill@ystz-skill
 
 5. 如果当前环境是 Codex / OpenCode / OpenClaw / Hermes，请分别读取：
    .codex/INSTALL.md
@@ -188,7 +188,7 @@ npx claudepluginhub hughyau/qiushi-skill
    .nanobot/INSTALL.md
 
 6. 安装完成后执行：
-   npx qiushi-skill validate
+   npx ystz-skill validate
 
 7. 如果没有 Node.js，再退回到仓库内置脚本：
    bash tests/validate.sh
@@ -231,7 +231,7 @@ npx claudepluginhub hughyau/qiushi-skill
 首选：
 
 ```bash
-npx qiushi-skill validate
+npx ystz-skill validate
 ```
 
 
@@ -270,7 +270,7 @@ powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File tests/validate.ps1
 ## 🗂️ 项目结构
 
 ```
-qiushi-skill/
+ystz-skill/
 ├── .claude-plugin/
 │   ├── marketplace.json              # Claude Code 原生 marketplace 入口
 │   └── plugin.json                   # Claude Code 插件配置
@@ -281,7 +281,7 @@ qiushi-skill/
 ├── .openclaw/INSTALL.md              # OpenClaw 安装入口
 ├── .nanobot/INSTALL.md               # nanobot 安装入口
 ├── bin/
-│   ├── qiushi-skill.mjs              # npm CLI 主入口
+│   ├── ystz-skill.mjs              # npm CLI 主入口
 │   └── lib/                          # detect / install / validate 模块
 ├── commands/                         # 手动 slash commands 入口
 ├── hooks/                            # Session 注入系统
@@ -333,11 +333,11 @@ qiushi-skill/
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=HughYau%2Fqiushi-skill&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=HughYau%2Fystz-skill&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HughYau/qiushi-skill&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=HughYau/qiushi-skill&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=HughYau/qiushi-skill&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HughYau/ystz-skill&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=HughYau/ystz-skill&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=HughYau/ystz-skill&type=date&legend=top-left" />
  </picture>
 </a>
 

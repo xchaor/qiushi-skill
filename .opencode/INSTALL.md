@@ -1,4 +1,4 @@
-# qiushi-skill for OpenCode
+# ystz-skill for OpenCode
 
 按下面步骤接入：
 
@@ -9,7 +9,7 @@
 5. 如果当前环境已安装Node.js，优先运行：
 
 ```bash
-npx qiushi-skill validate
+npx ystz-skill validate
 ```
 
 6. 如果当前环境没有 Node.js，检查当前的运行系统。

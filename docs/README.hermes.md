@@ -1,10 +1,10 @@
 # Hermes Agent 使用说明
 
-截至 **2026-04-14**，Hermes Agent 官方文档已经提供原生 `skills` 目录和 `hermes skills list` / `hermes chat --toolsets "skills"` 工作流。因此 `qiushi-skill` 在 Hermes 上不再以“没有 skills 系统”为前提，而是直接对接官方 skills 机制。
+截至 **2026-04-14**，Hermes Agent 官方文档已经提供原生 `skills` 目录和 `hermes skills list` / `hermes chat --toolsets "skills"` 工作流。因此 `ystz-skill` 在 Hermes 上不再以“没有 skills 系统”为前提，而是直接对接官方 skills 机制。
 
 ## 快速开始
 
-1. 把仓库内 `skills/` 复制到 `~/.hermes/skills/qiushi-skill/`
+1. 把仓库内 `skills/` 复制到 `~/.hermes/skills/ystz-skill/`
 2. 运行 `hermes skills list`，确认新技能被发现
 3. 启动会话：`hermes chat --toolsets "skills,terminal"`
 4. 先让会话吸收 `arming-thought` 的总原则，再按需触发具体方法论
@@ -23,8 +23,8 @@
 
 ## 验证
 
-- `hermes skills list` 能看到 qiushi-skill 相关条目
+- `hermes skills list` 能看到 ystz-skill 相关条目
 - 用一个明确案例触发 `contradiction-analysis` 或 `investigation-first`
-- 仓库级自检可运行 `npx qiushi-skill validate`
+- 仓库级自检可运行 `npx ystz-skill validate`
 
 更多细节见 [`.hermes/INSTALL.md`](../.hermes/INSTALL.md)。

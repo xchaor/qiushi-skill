@@ -1,6 +1,6 @@
 # OpenCode 使用说明
 
-`qiushi-skill` 在 OpenCode 中建议以“手动加载 skill 文件”的方式使用，避免把平台差异隐藏在文档承诺里。
+`ystz-skill` 在 OpenCode 中建议以“手动加载 skill 文件”的方式使用，避免把平台差异隐藏在文档承诺里。
 
 ## 快速开始
 
@@ -20,7 +20,7 @@
 优先执行：
 
 ```bash
-npx qiushi-skill validate
+npx ystz-skill validate
 ```
 
 如果当前环境没有 Node.js，再在 Windows 上执行：

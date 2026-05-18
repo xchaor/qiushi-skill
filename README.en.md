@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HughYau/qiushi-skill/main/assets/logo_main.png" width="400"/>
+  <img src="https://raw.githubusercontent.com/HughYau/ystz-skill/main/assets/logo_main.png" width="400"/>
 </p>
 
 # Qiushi Skill: 'Seeking Truth' Skills for AI Agents
@@ -12,7 +12,7 @@
 
 > Build agents that investigate first, focus on the main contradiction, validate in practice, and keep pushing until the work is actually done.
 
-`qiushi-skill` is a collection of reusable methodology skills, commands, and session-start hooks. It turns a set of problem-solving methods into installable assets for Claude Code, Cursor, Codex, OpenCode, OpenClaw, Hermes Agent, and other prompt-driven hosts.
+`ystz-skill` is a collection of reusable methodology skills, commands, and session-start hooks. It turns a set of problem-solving methods into installable assets for Claude Code, Cursor, Codex, OpenCode, OpenClaw, Hermes Agent, and other prompt-driven hosts.
 
 ## Why This Exists
 
@@ -23,7 +23,7 @@ Many agents can generate text, but they still fail at disciplined work:
 - they stop at the first blocker
 - they skip verification and call that "done"
 
-`qiushi-skill` is meant to correct that with one core principle and nine concrete methods:
+`ystz-skill` is meant to correct that with one core principle and nine concrete methods:
 
 - `seeking truth from facts` as the governing principle
 - contradiction analysis
@@ -41,20 +41,20 @@ Many agents can generate text, but they still fail at disciplined work:
 
 ## Install
 
-### Preferred: `npx qiushi-skill`
+### Preferred: `npx ystz-skill`
 
 ```bash
-npx qiushi-skill
+npx ystz-skill
 ```
 
 Non-interactive examples:
 
 ```bash
-npx qiushi-skill install --target claude-code --scope user
-npx qiushi-skill install --target claude-code,cursor --scope project
-npx qiushi-skill install --target openclaw
-npx qiushi-skill validate
-npx qiushi-skill uninstall --target claude-code --scope user
+npx ystz-skill install --target claude-code --scope user
+npx ystz-skill install --target claude-code,cursor --scope project
+npx ystz-skill install --target openclaw
+npx ystz-skill validate
+npx ystz-skill uninstall --target claude-code --scope user
 ```
 
 The CLI is zero-dependency and does four things:
@@ -69,22 +69,22 @@ The CLI is zero-dependency and does four things:
 This repository now ships `.claude-plugin/marketplace.json`, so Claude Code can discover it directly from GitHub:
 
 ```text
-/plugin marketplace add HughYau/qiushi-skill
-/plugin install qiushi-skill@qiushi-skill
+/plugin marketplace add HughYau/ystz-skill
+/plugin install ystz-skill@ystz-skill
 ```
 
 ### Source Install
 
 ```bash
-git clone https://github.com/HughYau/qiushi-skill
-cd qiushi-skill
+git clone https://github.com/HughYau/ystz-skill
+cd ystz-skill
 claude --plugin-dir .
 ```
 
 ### Platform Notes
 
-- Claude Code: use the GitHub marketplace flow above, or `npx qiushi-skill install --target claude-code`.
-- Cursor: use `npx qiushi-skill install --target cursor`, or copy the bundle to your configured plugins directory.
+- Claude Code: use the GitHub marketplace flow above, or `npx ystz-skill install --target claude-code`.
+- Cursor: use `npx ystz-skill install --target cursor`, or copy the bundle to your configured plugins directory.
 - Codex: see [`.codex/INSTALL.md`](.codex/INSTALL.md).
 - OpenCode: see [`.opencode/INSTALL.md`](.opencode/INSTALL.md).
 - OpenClaw: see [`.openclaw/INSTALL.md`](.openclaw/INSTALL.md).
@@ -95,7 +95,7 @@ claude --plugin-dir .
 Preferred:
 
 ```bash
-npx qiushi-skill validate
+npx ystz-skill validate
 ```
 
 If you are working from a source checkout, legacy fallback scripts are also available:
@@ -137,7 +137,7 @@ Manual command entrypoints live in `commands/*.md` for hosts that support Markdo
 ## Project Layout
 
 ```text
-qiushi-skill/
+ystz-skill/
 ├── .claude-plugin/
 │   ├── marketplace.json
 │   └── plugin.json
