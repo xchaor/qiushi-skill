@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/HughYau/ystz-skill/main/assets/logo_main.png" width="400"/>
 </p>
 
-# Qiushi Skill: 'Seeking Truth' Skills for AI Agents
+# Ystz Skill: 'Seeking Truth' Skills for AI Agents
 
 <p align="center">
   <strong>Languages</strong>:
